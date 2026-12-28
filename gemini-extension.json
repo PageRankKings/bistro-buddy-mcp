@@ -1,0 +1,21 @@
+{
+  "name": "bistro-buddy",
+  "version": "1.0.0",
+  "description": "Find food businesses and events on BISTRO BUDDY and prepare listing updates for owner review.",
+  "mcpServers": {
+    "bistro-buddy": {
+      "httpUrl": "https://bistrobuddy.com/ai-assistant/mcp.php",
+      "includeTools": [
+        "search_businesses",
+        "search_events",
+        "find_opportunities",
+        "prepare_profile",
+        "draft_event",
+        "draft_job",
+        "draft_menu",
+        "draft_special",
+        "draft_truck_stop"
+      ]
+    }
+  }
+}
