@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bistro-buddy",
+  "version": "1.0.0",
+  "description": "Find food businesses and events on BISTRO BUDDY and prepare listing updates for owner review.",
+  "author": {
+    "name": "BISTRO BUDDY",
+    "url": "https://bistrobuddy.com/"
+  },
+  "homepage": "https://bistrobuddy.com/ai-assistant/",
+  "keywords": [
+    "restaurants",
+    "food trucks",
+    "business listings",
+    "menus",
+    "events",
+    "hospitality jobs"
+  ]
+}
