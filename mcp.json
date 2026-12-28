@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "bistro-buddy": {
+      "type": "streamable-http",
+      "url": "https://bistrobuddy.com/ai-assistant/mcp.php"
+    }
+  }
+}
